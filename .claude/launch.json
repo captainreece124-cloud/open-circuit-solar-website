@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "solar-site",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "dist", "-p", "3001"],
+      "port": 3001
+    }
+  ]
+}
